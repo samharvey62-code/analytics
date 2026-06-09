@@ -68,9 +68,9 @@ defmodule Plausible do
 
   def product_name do
     if ee?() do
-      "Plausible Analytics"
+      "Fluxa Stats"
     else
-      "Plausible CE"
+      "Fluxa Stats"
     end
   end
 end

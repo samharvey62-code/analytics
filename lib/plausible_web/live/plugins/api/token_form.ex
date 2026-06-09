@@ -87,7 +87,7 @@ defmodule PlausibleWeb.Live.Plugins.API.TokenForm do
             Once created, we will not be able to show the Plugin Token again.
             Please copy the Plugin Token now and store it in a secure place.
             <span :if={@token_description == "WordPress"}>
-              You'll need to paste it in the settings area of the Plausible WordPress plugin.
+              You'll need to paste it in the settings area of the analytics WordPress plugin.
             </span>
           </p>
           <.button type="submit" class="w-full">

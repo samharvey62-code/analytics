@@ -413,10 +413,10 @@ defmodule PlausibleWeb.StatsController do
   end
 
   defp title(%{path_info: ["plausible.io"]}, _) do
-    "Plausible Analytics: Live Demo"
+    "Fluxa Stats: Live Demo"
   end
 
   defp title(_conn, site) do
-    "Plausible · " <> site.domain
+    "Fluxa Stats · " <> site.domain
   end
 end

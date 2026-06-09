@@ -25,7 +25,15 @@ module.exports = {
         gray: colors.slate,
         'gray-950': 'rgb(13, 18, 30)',
         'gray-850': 'rgb(26, 32, 44)',
-        'gray-825': 'rgb(37, 47, 63)'
+        'gray-825': 'rgb(37, 47, 63)',
+        // Fluxa Stats brand: remap Plausible's indigo accent to azure
+        indigo: {
+          50: '#eef6ff', 100: '#d9ecff', 200: '#b3d8ff', 300: '#80bdff', 400: '#4FB4FF',
+          500: '#1E90FF', 600: '#0A84FF', 700: '#0A66FF', 800: '#0A5CFF', 900: '#0b3aa8', 950: '#082a6e'
+        },
+      },
+      fontFamily: {
+        sans: ['Sora', 'ui-sans-serif', 'system-ui', '-apple-system', 'Segoe UI', 'Roboto', 'sans-serif'],
       },
       spacing: {
         '44': '11rem'

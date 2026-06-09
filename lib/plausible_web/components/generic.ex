@@ -529,10 +529,12 @@ defmodule PlausibleWeb.Components.Generic do
   def focus_box(assigns) do
     ~H"""
     <div
-      class="bg-white w-full max-w-lg mx-auto dark:bg-gray-800 text-gray-900 dark:text-gray-100 shadow-md rounded-md mt-12"
+      class="bg-white/70 dark:bg-gray-900/60 backdrop-blur-xl backdrop-saturate-150 w-full max-w-lg mx-auto text-gray-900 dark:text-gray-100 ring-1 ring-white/60 dark:ring-white/10 shadow-2xl rounded-3xl mt-12"
       {@rest}
     >
       <div class="p-8">
+        <img src="/images/ce/logo_light.svg" alt="Fluxa Stats" class="h-8 mx-auto mb-8 block dark:hidden" />
+        <img src="/images/ce/logo_dark.svg" alt="Fluxa Stats" class="h-8 mx-auto mb-8 hidden dark:block" />
         <.title :if={@title != []}>
           {render_slot(@title)}
         </.title>

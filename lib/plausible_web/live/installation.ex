@@ -137,7 +137,7 @@ defmodule PlausibleWeb.Live.Installation do
           <p class="mb-4">
             Your domain has been changed.
             <strong>
-              You must update the Plausible Installation on your site within 72 hours to guarantee continuous tracking.
+              You must update the Fluxa Stats Installation on your site within 72 hours to guarantee continuous tracking.
             </strong>
             <br />
             <br /> If you're using the API, please also make sure to update your API credentials.
@@ -151,7 +151,7 @@ defmodule PlausibleWeb.Live.Installation do
         </:subtitle>
 
         <:subtitle :if={@installation_type == "WordPress"}>
-          We've detected your website is using WordPress. Here's how to integrate Plausible:
+          We've detected your website is using WordPress. Here's how to integrate Fluxa Stats:
           <.focus_list>
             <:item>
               <.styled_link href="https://plausible.io/wordpress-analytics-plugin" new_tab={true}>
@@ -164,7 +164,7 @@ defmodule PlausibleWeb.Live.Installation do
           </.focus_list>
         </:subtitle>
         <:subtitle :if={@installation_type == "GTM"}>
-          We've detected your website is using Google Tag Manager. Here's how to integrate Plausible:
+          We've detected your website is using Google Tag Manager. Here's how to integrate Fluxa Stats:
           <.focus_list>
             <:item>
               <.styled_link href="https://plausible.io/docs/google-tag-manager" new_tab={true}>
