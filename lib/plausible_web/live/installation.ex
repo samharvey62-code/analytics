@@ -101,7 +101,7 @@ defmodule PlausibleWeb.Live.Installation do
     <div>
       <.flash_messages flash={@flash} />
       <PlausibleWeb.Components.FirstDashboardLaunchBanner.set :if={@site_created?} site={@site} />
-      <PlausibleWeb.Components.FlowProgress.render flow={@flow} current_step="Install Plausible" />
+      <PlausibleWeb.Components.FlowProgress.render flow={@flow} current_step="Install Fluxa Stats" />
 
       <.focus_box>
         <:title :if={is_nil(@installation_type)}>
@@ -154,7 +154,7 @@ defmodule PlausibleWeb.Live.Installation do
           We've detected your website is using WordPress. Here's how to integrate Fluxa Stats:
           <.focus_list>
             <:item>
-              <.styled_link href="https://plausible.io/wordpress-analytics-plugin" new_tab={true}>
+              <.styled_link href="https://fluxastats.com/wordpress-analytics-plugin" new_tab={true}>
                 Install our WordPress plugin
               </.styled_link>
             </:item>
@@ -167,7 +167,7 @@ defmodule PlausibleWeb.Live.Installation do
           We've detected your website is using Google Tag Manager. Here's how to integrate Fluxa Stats:
           <.focus_list>
             <:item>
-              <.styled_link href="https://plausible.io/docs/google-tag-manager" new_tab={true}>
+              <.styled_link href="https://fluxastats.com/docs/google-tag-manager" new_tab={true}>
                 Read our Tag Manager guide
               </.styled_link>
             </:item>
@@ -180,7 +180,7 @@ defmodule PlausibleWeb.Live.Installation do
         <:subtitle :if={@installation_type == "manual"}>
           Paste this snippet into the <code>&lt;head&gt;</code>
           section of your site. See our
-          <.styled_link href="https://plausible.io/docs/integration-guides" new_tab={true}>
+          <.styled_link href="https://fluxastats.com/docs/integration-guides" new_tab={true}>
             installation guides.
           </.styled_link>
           Once done, click the button below to verify your installation.
@@ -267,7 +267,7 @@ defmodule PlausibleWeb.Live.Installation do
     var script = document.createElement('script');
     script.defer = true;
     script.dataset.domain = "#{domain}";
-    script.dataset.api = "https://plausible.io/api/event";
+    script.dataset.api = "#{PlausibleWeb.Endpoint.url()}/api/event";
     script.src = "#{tracker_url(script_config)}";
     document.getElementsByTagName('head')[0].appendChild(script);
     </script>
@@ -346,49 +346,49 @@ defmodule PlausibleWeb.Live.Installation do
         variant="outbound-links"
         label="Outbound links"
         tooltip="Automatically track clicks on external links. These count towards your billable pageviews."
-        learn_more="https://plausible.io/docs/outbound-link-click-tracking"
+        learn_more="https://fluxastats.com/docs/outbound-link-click-tracking"
       />
       <.script_extension_control
         config={@script_config}
         variant="file-downloads"
         label="File downloads"
         tooltip="Automatically track file downloads. These count towards your billable pageviews."
-        learn_more="https://plausible.io/docs/file-downloads-tracking"
+        learn_more="https://fluxastats.com/docs/file-downloads-tracking"
       />
       <.script_extension_control
         config={@script_config}
         variant="404"
         label="404 error pages"
         tooltip="Find 404 error pages on your site. These count towards your billable pageviews. Additional action required."
-        learn_more="https://plausible.io/docs/error-pages-tracking-404"
+        learn_more="https://fluxastats.com/docs/error-pages-tracking-404"
       />
       <.script_extension_control
         config={@script_config}
         variant="hash"
         label="Hashed page paths"
         tooltip="Automatically track page paths that use a # in the URL."
-        learn_more="https://plausible.io/docs/hash-based-routing"
+        learn_more="https://fluxastats.com/docs/hash-based-routing"
       />
       <.script_extension_control
         config={@script_config}
         variant="tagged-events"
         label="Custom events"
         tooltip="Tag site elements like buttons, links and forms to track user activity. These count towards your billable pageviews. Additional action required."
-        learn_more="https://plausible.io/docs/custom-event-goals"
+        learn_more="https://fluxastats.com/docs/custom-event-goals"
       />
       <.script_extension_control
         config={@script_config}
         variant="pageview-props"
         label="Custom properties"
         tooltip="Attach custom properties (also known as custom dimensions) to pageviews or custom events to create custom metrics. Additional action required."
-        learn_more="https://plausible.io/docs/custom-props/introduction"
+        learn_more="https://fluxastats.com/docs/custom-props/introduction"
       />
       <.script_extension_control
         config={@script_config}
         variant="revenue"
         label="Ecommerce revenue"
         tooltip="Assign monetary values to purchases and track revenue attribution. Additional action required."
-        learn_more="https://plausible.io/docs/ecommerce-revenue-tracking"
+        learn_more="https://fluxastats.com/docs/ecommerce-revenue-tracking"
       />
     </form>
     """

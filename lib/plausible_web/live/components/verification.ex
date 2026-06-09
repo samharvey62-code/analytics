@@ -104,7 +104,7 @@ defmodule PlausibleWeb.Live.Components.Verification do
           <.focus_list>
             <:item :if={ee?() and @attempts >= 3}>
               <b>Need further help with your installation?</b>
-              <.styled_link href="https://plausible.io/contact">
+              <.styled_link href="https://fluxastats.com/contact">
                 Contact us
               </.styled_link>
             </:item>

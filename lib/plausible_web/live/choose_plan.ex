@@ -9,8 +9,8 @@ defmodule PlausibleWeb.Live.ChoosePlan do
   alias PlausibleWeb.Components.Billing.{PlanBox, PlanBenefits, Notice, PageviewSlider}
   alias Plausible.Billing.{Plans, Quota}
 
-  @contact_link "https://plausible.io/contact"
-  @billing_faq_link "https://plausible.io/docs/billing"
+  @contact_link "https://fluxastats.com/contact"
+  @billing_faq_link "https://fluxastats.com/docs/billing"
 
   def mount(_params, %{"remote_ip" => remote_ip}, socket) do
     socket =
